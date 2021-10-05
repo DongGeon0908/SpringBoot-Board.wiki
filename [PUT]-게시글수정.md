@@ -2,7 +2,7 @@
 
 |METHOD|URL|...|
 |---|---|---|
-|PUT|/api/member|게시글수정|
+|PUT|/api/member/{id}|게시글수정|
 
 ### Request Header
 

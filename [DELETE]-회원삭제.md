@@ -8,7 +8,7 @@
 
 ```json
 {
-    "Content-Type": "application/json"
+   "Content-Type": "application/json"
 }
 ```
 
@@ -16,7 +16,7 @@
 
 ```json
 {
-	"email" : "wrjs@naver.com"
+   "email" : "wrjs@naver.com"
 }
 ```
 

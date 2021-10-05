@@ -34,6 +34,6 @@
 ```json
 {
   "status": 400,
-  "message": "NOT_EXIST_POST"
+  "message": "NOT_EXIST_MEMBER"
 }
 ```
